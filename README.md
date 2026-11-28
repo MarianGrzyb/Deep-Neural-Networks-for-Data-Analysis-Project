@@ -42,3 +42,22 @@ simple reproduction of the sanity run
 !python -m src.train --config configs/base.yaml --mode sanity --run-name sanity_v1
 ```
 go through ```\notebooks\run_instruction.ipynb``` to reproduce all the steps: sanity run, first training run -> app demo
+
+## Phase 3:
+
+#### What’s there:
+- Experimentation that aims to reach the goal of the project (e.g. steps similar to the ones presented in the above chart) [?]
+- Compare you solution to baseline solution(s) [?]
+
+#### How to get points (max. 25): upload final project code, logs from the best run and final presentation (max. 10 min) to eNauczenie site.
+- Final code [3 pts] [?]
+- Logs from the best run [2 pts] [?]
+- Final presentation: [20 pts] [?]
+  - Live demo [?]
+  - Evidence of effort put into the project (results, logs, descriptions, conclusions) [grading here depends on character and difficulty of the tackled problem and, especially, on students’ understanding of applied methods and results] [?]
+
+#### DEADLINE: 14.12.2026
+
+#### Division
+- Klaudia [1]
+- Mateusz [2]
