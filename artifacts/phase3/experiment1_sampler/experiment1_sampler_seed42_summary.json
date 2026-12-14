@@ -1,0 +1,26 @@
+{
+  "run_name": "experiment1_sampler_seed42",
+  "device": "cuda",
+  "best_epoch": 2,
+  "best_validation_macro_f1": 0.9768645357686454,
+  "validation_metrics_at_best_checkpoint": {
+    "loss": 0.018215599936248068,
+    "macro_f1": 0.9768645357686454,
+    "recall_benign": 0.875,
+    "recall_malignant": 1.0,
+    "recall_normal": 1.0
+  },
+  "class_counts": [
+    39.0,
+    846.0,
+    20.0
+  ],
+  "class_sampling_weights": [
+    0.025641025975346565,
+    0.0011820330983027816,
+    0.05000000074505806
+  ],
+  "sampling_strategy": "WeightedRandomSampler",
+  "loss_function": "unweighted CrossEntropyLoss",
+  "test_split_used": false
+}

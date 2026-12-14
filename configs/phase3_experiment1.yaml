@@ -1,0 +1,22 @@
+project:
+  name: fetal-ultrasound-phase3-experiment1-sampler
+  seed: 42
+data:
+  root: /content/phase3_data/Ultrasound Fetus Dataset/Ultrasound Fetus Dataset/Data/Data
+  manifest_path: artifacts/phase3/clean_data/manifest_phase3_clean.csv
+  image_size: 224
+  num_workers: 2
+model:
+  name: resnet18
+  pretrained: true
+  num_classes: 3
+training:
+  batch_size: 16
+  epochs: 20
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  early_stopping_patience: 5
+logging:
+  artifact_dir: artifacts/phase3/experiment1_sampler
+  log_dir: runs/phase3/experiment1_sampler
+  checkpoint_name: best_experiment1_sampler.pth

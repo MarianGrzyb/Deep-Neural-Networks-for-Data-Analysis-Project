@@ -1,0 +1,26 @@
+{
+  "run_name": "experiment2_scheduler_seed42",
+  "device": "cuda",
+  "best_epoch": 3,
+  "best_validation_macro_f1": 0.9445983379501385,
+  "validation_metrics_at_best_checkpoint": {
+    "loss": 0.09532295488036023,
+    "macro_f1": 0.9445983379501385,
+    "recall_benign": 1.0,
+    "recall_malignant": 0.9835164835164835,
+    "recall_normal": 1.0
+  },
+  "class_weights": [
+    7.735042572021484,
+    0.35657998919487,
+    15.083333015441895
+  ],
+  "loss_function": "WeightedCrossEntropyLoss",
+  "optimizer": "AdamW",
+  "scheduler": "ReduceLROnPlateau",
+  "scheduler_monitor": "validation_loss",
+  "scheduler_factor": 0.1,
+  "scheduler_patience": 2,
+  "scheduler_min_lr": 1e-06,
+  "test_split_used": false
+}

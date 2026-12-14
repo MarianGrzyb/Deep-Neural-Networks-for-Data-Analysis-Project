@@ -1,0 +1,23 @@
+{
+  "run_name": "experiment3_frozen_seed42",
+  "device": "cuda",
+  "best_epoch": 13,
+  "best_validation_macro_f1": 0.9445983379501385,
+  "validation_metrics_at_best_checkpoint": {
+    "loss": 0.06482230158618245,
+    "macro_f1": 0.9445983379501385,
+    "recall_benign": 1.0,
+    "recall_malignant": 0.9835164835164835,
+    "recall_normal": 1.0
+  },
+  "class_weights": [
+    7.735042572021484,
+    0.35657998919487,
+    15.083333015441895
+  ],
+  "backbone_frozen": true,
+  "trainable_module": "model.fc",
+  "trainable_parameters": 1539,
+  "total_parameters": 11178051,
+  "test_split_used": false
+}
