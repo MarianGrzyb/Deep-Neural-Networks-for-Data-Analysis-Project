@@ -1,0 +1,63 @@
+{
+    "test_split_used": true,
+    "checkpoint": "artifacts/phase3/experiment1_sampler/best_experiment1_sampler.pth",
+    "checkpoint_epoch": 2,
+    "validation_macro_f1": 0.9768645357686454,
+    "test_samples": 195,
+    "test_loss": 0.008337690449134709,
+    "accuracy": 0.9948717948717949,
+    "macro_precision": 0.9981785063752276,
+    "macro_recall": 0.9583333333333334,
+    "macro_f1": 0.9768645357686454,
+    "weighted_f1": 0.9947078796393866,
+    "per_class_metrics": {
+        "benign": {
+            "precision": 1.0,
+            "recall": 0.875,
+            "f1-score": 0.9333333333333333,
+            "support": 8.0
+        },
+        "malignant": {
+            "precision": 0.994535519125683,
+            "recall": 1.0,
+            "f1-score": 0.9972602739726028,
+            "support": 182.0
+        },
+        "normal": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 5.0
+        },
+        "accuracy": 0.9948717948717949,
+        "macro avg": {
+            "precision": 0.9981785063752276,
+            "recall": 0.9583333333333334,
+            "f1-score": 0.9768645357686454,
+            "support": 195.0
+        },
+        "weighted avg": {
+            "precision": 0.9948998178506375,
+            "recall": 0.9948717948717949,
+            "f1-score": 0.9947078796393866,
+            "support": 195.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            7,
+            1,
+            0
+        ],
+        [
+            0,
+            182,
+            0
+        ],
+        [
+            0,
+            0,
+            5
+        ]
+    ]
+}

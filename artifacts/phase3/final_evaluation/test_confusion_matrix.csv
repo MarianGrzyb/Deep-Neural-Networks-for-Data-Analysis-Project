@@ -1,0 +1,4 @@
+,predicted_benign,predicted_malignant,predicted_normal
+actual_benign,7,1,0
+actual_malignant,0,182,0
+actual_normal,0,0,5

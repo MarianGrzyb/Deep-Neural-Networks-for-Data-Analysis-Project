@@ -22,7 +22,7 @@ st.write(
 
 checkpoint_path = st.text_input(
     "Model checkpoint",
-    value="artifacts/sanity/training_v1_best_model.pth",
+    value="artifacts/phase3/experiment1_sampler/best_experiment1_sampler.pth",
 )
 
 uploaded_file = st.file_uploader(

@@ -11,7 +11,7 @@ from src.model import build_model
 
 def load_inference_model(
     checkpoint_path: str | Path,
-    config_path: str | Path = "configs/base.yaml",
+    config_path: str | Path = "configs/phase3_experiment1.yaml",
 ):
     checkpoint_path = Path(checkpoint_path)
     config_path = Path(config_path)
